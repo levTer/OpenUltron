@@ -96,6 +96,10 @@ EXPECTED_TOOLS = {
     "browser_extract",
     # browser_axtree.py
     "browser_axtree",
+    # app_control.py
+    "list_apps",
+    "open_app",
+    "close_app",
     # proactive_tools.py
     "check_permission",
     "queue_action",

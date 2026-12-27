@@ -13,6 +13,7 @@ logger = logging.getLogger(__name__)
 # Each is wrapped in try/except so the package loads even before the
 # individual tool modules are created or if optional dependencies are missing.
 _BUILTIN_TOOL_MODULES = (
+    "app_control",
     "calculator",
     "think",
     "retrieval",
